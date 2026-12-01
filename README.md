@@ -1,3 +1,5 @@
+## Deprecation
+
 <img src="https://raw.githubusercontent.com/siphonophore-org/siphonophore/main/brand/necto/logo.svg" alt="Necto" width="96" align="left">
 
 **Scripts is retired in favor of [Necto](https://github.com/siphonophore-org/necto).** Scripts are part of Necto.
